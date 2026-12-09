@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+mss
+numpy
+onnxruntime
+PyQt6; sys_platform == "win32"

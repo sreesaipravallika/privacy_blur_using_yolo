@@ -1,0 +1,14 @@
+# environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# private / large files - never commit these
+owner.npy
+models/
+*.pt
+*.onnx
+
+old/

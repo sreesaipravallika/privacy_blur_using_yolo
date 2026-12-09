@@ -1,0 +1,43 @@
+{
+  "_note": "Edit any value here - no code changes needed. Delete a line to use its default. Keys starting with _ are comments.",
+  "use_enrollment": true,
+  "show_preview": true,
+  "camera_index": 0,
+  "model_path": "yolov8n-pose.pt",
+  "img_size": 960,
+  "person_conf": 0.5,
+  "kp_conf": 0.6,
+  "shoulder_conf": 0.4,
+  "min_eye_dist_px": 10.0,
+  "yaw_range": [
+    0.3,
+    0.7
+  ],
+  "max_distance_cm": 150.0,
+  "camera_hfov_deg": 65.0,
+  "eye_spacing_cm": 6.3,
+  "owner_threshold": 0.35,
+  "min_eye_dist_id_px": 18.0,
+  "owner_sticky_sec": 3.0,
+  "owner_sticky_iou": 0.4,
+  "owner_sticky_min_score": 0.15,
+  "frames_to_blur": 8,
+  "seconds_to_unblur": 1.0,
+  "blur_downscale": 0.04,
+  "overlay_mode": "live",
+  "live_blur_style": "acrylic",
+  "live_tint_rgb": [
+    15,
+    15,
+    25
+  ],
+  "live_tint_alpha": 160,
+  "live_click_through": true,
+  "enroll_samples": 20,
+  "enroll_interval_sec": 0.35,
+  "enroll_min_eye_px": 40.0,
+  "enroll_kp_conf": 0.6,
+  "enroll_img_size": 640,
+  "enroll_min_samples": 8,
+  "enroll_diversity": 0.985
+}
